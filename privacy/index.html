@@ -20,40 +20,44 @@
   <p class="meta"><strong>Operator:</strong> Pin-Hung Chiang, Calgary, Alberta, Canada<br>
   <strong>Contact:</strong> <a href="mailto:support@chinookdating.com">support@chinookdating.com</a><br>
   <strong>Effective date:</strong> October 28, 2026<br>
-  <strong>Last updated:</strong> December 7, 2026</p>
+  <strong>Last updated:</strong> December 14, 2026</p>
 
   <h2>What we collect</h2>
   <ul>
     <li><strong>Waitlist data:</strong> if you join the waitlist on this website, we store your email address and use it only to notify you about the launch. You can ask us to remove it at any time via the contact below.</li>
-    <li><strong>Account data:</strong> email address, password (stored hashed by our auth provider), date of birth (used to verify you are 18+; we calculate age and do not publish your birthday).</li>
-    <li><strong>Profile data you provide:</strong> display name, introduction text, city, interests and preferences, and up to six photos you upload.</li>
-    <li><strong>Optional verification data:</strong> selfie review is not currently enabled. If it becomes available and you choose to use it, the selfie evidence you submit for that review is private, never shown on your public profile, and submitting it does not by itself verify identity.</li>
-    <li><strong>Location (optional, coarse only):</strong> nearby discovery is not currently enabled, and we do not collect location data while it is off. If it is enabled in a future version and you explicitly turn it on and consent again in the app, we store a coarse grid cell (about 0.05°) derived from your device location — never your precise GPS coordinates — for up to six hours unless you stop sharing sooner.</li>
+    <li><strong>Account data:</strong> email address, password (stored hashed by our auth provider), date of birth (used to verify you are 18+; we calculate age and do not publish your birthday). If you sign in with Apple or Google, we receive the email address (which may be an Apple private-relay address) and account identifier those services provide; we never receive your Apple or Google password.</li>
+    <li><strong>Profile data you provide:</strong> display name, introduction text, prompt answers, city, interests and preferences (including what you are looking for), and up to six photos you upload. Activity photos you upload for activities you host are stored the same way.</li>
+    <li><strong>Optional photo verification (selfie review) — enabled:</strong> you may choose to submit one live selfie so a human reviewer can compare it with your profile photos. If approved, your profile shows a "Photo verified" badge. The badge means only that a person reviewed the selfie against your profile photos — it is <strong>not</strong> identity, age, or background verification, and no ID documents or audio are requested. Your selfie is private: it is never shown on your public profile or to other members, and only the operator or an authorized reviewer can see it. It is stored until you withdraw the review and delete it in the app, or the operator removes it; there is no automatic deletion schedule, and withdrawing also revokes any approval from that review. Copies in backups may take longer to disappear.</li>
+    <li><strong>Location — on your device only:</strong> when you tap a location button in the app (for example, to sort places or activities by distance), the app asks for foreground location permission and reads your device location once. The coordinates stay in memory on your device to calculate distances: they are <strong>never uploaded, stored, or shared</strong>, and Chinook does not track your location in the background or share your location with other members. If you decline permission, the feature simply keeps its original order.</li>
+    <li><strong>Nearby discovery is not enabled:</strong> we do not collect or store location data for nearby-people discovery. If such a feature is ever enabled in a future version, it would require you to explicitly turn it on and consent again in the app, and this policy would be updated before it takes effect.</li>
+    <li><strong>Push notifications (optional):</strong> if notifications are enabled and you grant permission, we store a push token for your device (an Expo push token), its platform, and your notification preference, linked to your account, so we can send notifications about matches, messages, invitations, and activity updates and reminders. Notification content is generic — it never includes message text, names, or invitation details. You can turn notifications off in the app or in your device settings.</li>
+    <li><strong>Optional in-app surveys:</strong> from time to time the app may ask a short optional question (for example after an activity, or a brief monthly survey). If you answer, we store your choice or rating, any comment you write, and the fact that you answered or skipped, linked to your account. Survey answers are used only to improve Chinook — never for advertising, and never sold.</li>
     <li><strong>Communications:</strong> messages you send to your matches, invitations and activity plans you create or respond to, and your confirmations.</li>
     <li><strong>Safety data:</strong> reports you file (the person reported, category, and your description), moderation review records created when the operator reviews a report, and block/unmatch actions.</li>
     <li><strong>Technical data:</strong> our infrastructure providers automatically keep basic technical logs (such as IP address, device and app version, and error logs) needed to operate and secure the service. We do not currently run third-party advertising or behavioural analytics.</li>
   </ul>
 
   <h2>How we use it</h2>
-  <p>To operate the service (accounts, matching, messaging, invitations and activities, and nearby discovery when it is enabled and you opt in), to enforce consent-based visibility (your private profile is never public unless you review and publish it), for safety and abuse prevention (report review, account enforcement), and to meet legal obligations. We do not sell personal information.</p>
+  <p>To operate the service (accounts, matching, messaging, invitations and activities, photo verification when you request it, notifications when you enable them, and optional surveys), to enforce consent-based visibility (your private profile is never public unless you review and publish it), for safety and abuse prevention (report review, account enforcement), and to meet legal obligations. We do not sell personal information.</p>
 
   <h2>Who can see what</h2>
   <ul>
-    <li>Your <strong>private profile</strong> (photos, birthday, email) is visible only to you, except the operator when needed to review a safety report. Chinook is operated by one person, who personally reviews reports.</li>
-    <li>Your <strong>public profile</strong> shows only what you reviewed and published: name, age, introduction, city, interests, preferences.</li>
+    <li>Your <strong>private profile</strong> (photos, birthday, email) is visible only to you, except the operator when needed to review a safety report. Chinook is operated by one person, who personally reviews reports. Your <strong>selfie</strong> is visible only to the operator or an authorized reviewer, never to other members.</li>
+    <li>Your <strong>public profile</strong> shows only what you reviewed and published: name, age, introduction, prompt answers, published photos, city, interests, preferences, and a "Photo verified" badge if your selfie review was approved.</li>
     <li><strong>Exact venues</strong> in private plans are shown only to the participants who confirmed them; public activity cards never include exact venues.</li>
-    <li>Service providers that process data on our behalf: Supabase (database, authentication, storage — account data is stored in Canada, in the Canada Central region), Resend (email delivery), Expo (app delivery and updates), and GitHub Pages (hosting of this website). Some providers, such as email delivery, may process data outside Canada.</li>
+    <li>Service providers that process data on our behalf: Supabase (database, authentication, storage — account data is stored in Canada, in the Canada Central region), Resend (email delivery), Expo (app delivery, updates, and push notification delivery), Apple and Google (only if you choose their sign-in), and GitHub Pages (hosting of this website). Some providers, such as email and push delivery, may process data outside Canada.</li>
   </ul>
 
   <h2>Retention and deletion</h2>
   <ul>
-    <li>Coarse nearby location expires automatically (six hours) or when you stop sharing.</li>
+    <li>On-device location is never uploaded or stored, so there is nothing to retain. Nearby-discovery location is not collected while that feature is off.</li>
+    <li>Your selfie is kept until you withdraw the review and delete it in the app, or the operator removes it (see above). Push tokens and survey answers are kept while your account exists, subject to the deletion rules below; turning notifications off stops notifications to that device.</li>
     <li>You may request account deletion in the app. Deletion freezes your account immediately; private data is then erased, except safety reports and related moderation records, which are retained for at most 24 months from the date of the report and then purged. After deletion completes, we keep only a deletion receipt — your account's random identifier and the completion time, with no name, email or content — for up to 12 months as proof the deletion happened; it is then purged.</li>
     <li>Backups are retained for a limited period and then overwritten.</li>
   </ul>
 
   <h2>Your choices</h2>
-  <p>You can edit or unpublish your public profile, stop location sharing, block or unmatch any person, withdraw consent-based features at any time, and request access, correction, or deletion of your personal information by contacting <a href="mailto:support@chinookdating.com">support@chinookdating.com</a>. We respond within the timelines required by applicable law.</p>
+  <p>You can edit or unpublish your public profile, withdraw a selfie review and delete the selfie, turn notifications off, revoke location permission in your device settings, block or unmatch any person, withdraw consent-based features at any time, and request access, correction, or deletion of your personal information by contacting <a href="mailto:support@chinookdating.com">support@chinookdating.com</a>. We respond within the timelines required by applicable law.</p>
 
   <h2>Adults only</h2>
   <p>Chinook is for people 18 or older. Accounts found to belong to minors are removed and their data deleted.</p>
@@ -61,7 +65,7 @@
   <h2>Changes</h2>
   <p>We will announce material changes in the app before they take effect.</p>
 
-  <p class="meta" style="margin-top:40px;"><a href="/">← Back to chinookdating.com</a></p>
+  <p class="meta" style="margin-top:40px;"><a href="/">← Back to chinookdating.com</a> · <a href="/support">Support</a> · <a href="/terms">Terms of Service</a></p>
 </main>
 </body>
 </html>
